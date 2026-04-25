@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Registration Form</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Link JS -->
+    
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="myForm" autocomplete="off">
+
+        <input type="text" id="fname" placeholder="First Name" maxlength="50" required>
+
+        <input type="text" id="lname" placeholder="Last Name" maxlength="50" required>
+
+        <input type="email" id="email" placeholder="Email" maxlength="100" required>
+
+        <input type="password" id="password" placeholder="Password" minlength="6" maxlength="50" required>
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" minlength="6" maxlength="50" required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
